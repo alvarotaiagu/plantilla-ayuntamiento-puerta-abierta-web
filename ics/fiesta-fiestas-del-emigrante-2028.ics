@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Ribera del Fresno//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-fiestas-del-emigrante-2026@ribera-del-fresno.agenda
-DTSTAMP:20261231T131602Z
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260816
+UID:fiesta-fiestas-del-emigrante-2028@ribera-del-fresno.agenda
+DTSTAMP:20270101T134732Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
 SUMMARY:Fiestas del Emigrante
 URL:https://alvarotaiagu.github.io/plantilla-ayuntamiento-puerta-abierta-we
- b/agenda.html#evento-fiesta-fiestas-del-emigrante-2026
+ b/agenda.html#evento-fiesta-fiestas-del-emigrante-2028
 END:VEVENT
 END:VCALENDAR
